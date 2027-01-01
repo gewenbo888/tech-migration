@@ -344,8 +344,8 @@ export default function HomePage() {
               </h2>
               <p className="text-muted mt-3 max-w-2xl text-[15.5px] leading-relaxed">
                 {t({
-                  en: "Fragmented SaaS drains $1,739 and 20+ hours a week, however most builders stay locked in rented centers. After 30 days testing 83 live MCP/x402 tools, step 1 is locking in owned rails via two direct paths.",
-                  zh: "只读历史却没有自有执行系统，每周仍会白白烧掉 20 小时与 $1,739 分散软件订阅成本；但是大多数团队仍停在租用既有中心。经过 30 天实测 83 套在线 MCP/x402 工具，第一步就是通过两条直达路径把结构洞察变成自有基础设施。",
+                  en: "Fragmented SaaS drains $2,632 and 20+ hours a week, however most builders stay locked in rented centers. After 30 days testing 130 live MCP/x402 tools, step 1 is locking in owned rails via two direct paths.",
+                  zh: "只读历史却没有自有执行系统，每周仍会白白烧掉 20 小时与 $2,632 分散软件订阅成本；但是大多数团队仍停在租用既有中心。经过 30 天实测 130 套在线 MCP/x402 工具，第一步就是通过两条直达路径把结构洞察变成自有基础设施。",
                 })}
               </p>
             </div>
@@ -378,24 +378,27 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 className="group block border border-cyan/40 bg-bg p-6 hover:bg-surface hover:border-cyan transition-colors"
               >
-                <div className="micro text-cyan mb-2">{t({ en: "All-81-Kit Bundle · $59 vs $1,739 (Save $1,680)", zh: "81 件套源码 · $59 打包（单买 $1,739 · 省 $1,680）" })}</div>
+                <div className="micro text-cyan mb-2">{t({ en: "All-128-Kit Bundle · $59 vs $2,632 (Save $2,573)", zh: "128 件套源码 · $59 打包（单买 $2,632 · 省 $2,573）" })}</div>
                 <div className="display text-2xl md:text-3xl text-text group-hover:text-cyan transition-colors leading-tight mb-2">
-                  {t({ en: "Sovereign AI Hub (83 Tools · 81 Kits)", zh: "Sovereign AI Hub（83 工具 · 81 源码包）" })}
+                  {t({ en: "Sovereign AI Hub (130 Tools · 128 Kits)", zh: "Sovereign AI Hub（130 工具 · 128 源码包）" })}
                 </div>
                 <div className="text-muted text-[14px] leading-relaxed mb-4">
                   {t({
-                    en: "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.",
-                    zh: "83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。",
+                    en: "130 live Base USDC x402 APIs & MCP endpoints plus 128 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.",
+                    zh: "130 款在线 Base USDC x402 API 与 MCP 端点 + 128 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。",
                   })}
                 </div>
                 <div className="font-mono text-[11px] uppercase tracking-[0.16em] text-cyan">
-                  {t({ en: "Unlock All-81-Kit ($59) via ?sku=sovereign-ai →", zh: "直达解锁 81 件套 ($59) →" })}
+                  {t({ en: "Unlock All-128-Kit ($59) via ?sku=sovereign-ai →", zh: "直达解锁 128 件套 ($59) →" })}
                 </div>
               </a>
             </div>
             <div className="mt-5 flex flex-wrap gap-5 font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
               <a href="https://sovereign-ai.psyverse.fun/?src=tech-migration" target="_blank" rel="noopener noreferrer" className="text-cyan hover:text-gold transition-colors">
-                {t({ en: "Browse 83 Live x402 Tools ↗", zh: "浏览 83 款在线 x402 工具 ↗" })}
+                {t({ en: "Browse 130 Live x402 Tools ↗", zh: "浏览 130 款在线 x402 工具 ↗" })}
+              </a>
+              <a href="https://sovereign-ai.psyverse.fun/?src=tech-migration&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:text-gold transition-colors">
+                {t({ en: "Start Small: $9 Top-5 Starter Pack ↗", zh: "$9 核心 5 件套体验包 ↗" })}
               </a>
               <a href="https://psyverse.fun/pay?src=tech-migration&sku=solofoundry#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
                 {t({ en: "Solo Foundry Kit ($29) ↗", zh: "Solo Foundry 独立建造包 (¥99/$29) ↗" })}

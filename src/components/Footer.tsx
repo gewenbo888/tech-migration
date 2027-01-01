@@ -38,8 +38,9 @@ export default function Footer() {
           <h5 className="micro text-dim">{t({ en: "Series & Sovereign", zh: "系列与主权" })}</h5>
           <ul className="space-y-1">
             <li><a href="https://psyverse.fun/pay?src=tech-migration&sku=master" target="_blank" rel="noopener noreferrer" className="text-gold hover:opacity-80 transition-opacity">{t({ en: "Reality Sovereignty ($29/$49)", zh: "《现实主权》(¥99/¥199)" })}</a></li>
-            <li><a href="https://psyverse.fun/pay?src=tech-migration&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="text-cyan hover:opacity-80 transition-opacity">{t({ en: "81 AI Kits ($59 Bundle)", zh: "81 套 AI 源码 ($59)" })}</a></li>
-            <li><a href="https://sovereign-ai.psyverse.fun/?src=tech-migration" target="_blank" rel="noopener noreferrer" className="text-text hover:text-gold transition-colors">{t({ en: "83 Live x402 APIs", zh: "83 款在线 x402 工具" })}</a></li>
+            <li><a href="https://psyverse.fun/pay?src=tech-migration&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="text-cyan hover:opacity-80 transition-opacity">{t({ en: "128 AI Kits ($59 Bundle)", zh: "128 套 AI 源码 ($59)" })}</a></li>
+            <li><a href="https://sovereign-ai.psyverse.fun/?src=tech-migration&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="text-text hover:text-gold transition-colors">{t({ en: "$9 Starter Pack", zh: "$9 核心 5 件套" })}</a></li>
+            <li><a href="https://sovereign-ai.psyverse.fun/?src=tech-migration" target="_blank" rel="noopener noreferrer" className="text-text hover:text-gold transition-colors">{t({ en: "130 Live x402 APIs", zh: "130 款在线 x402 工具" })}</a></li>
             <li><a href="https://ai-for-money.psyverse.fun/?src=tech-migration" target="_blank" rel="noopener noreferrer" className="text-text hover:text-gold transition-colors">{t({ en: "AI for Money", zh: "AI 搞钱配方库" })}</a></li>
             <li><a href="https://psyverse.fun/payment?src=tech-migration" target="_blank" rel="noopener noreferrer" className="text-text hover:text-gold transition-colors">{t({ en: "Direct Payment", zh: "统一收款通道" })}</a></li>
             <li><a href="https://psyverse.fun" className="text-text hover:text-gold transition-colors">psyverse.fun</a></li>
